@@ -6,8 +6,10 @@ Simple Python Library to convert JSON to XML
    Converting all JSON files to XML files in a folder 
 
 ## [json2xml.py](https://github.com/DundiVedantam/programming-using-python/blob/master/json2xml.py)
-   Will convert particular file****
+   Will convert particular file
+
    it takes json file as argument 
+
    ex:
         json2xml.py test.json 
         convert test.json to test.xml     

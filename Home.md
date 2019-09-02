@@ -11,7 +11,7 @@ It lets you convert json to xml in following ways:
 * from a json file
 * from an API that emits json data
 
-#Converting python as binary
+# Converting python as binary
 1. cython -2 --embed -o json2xml.c json2xml.py
 2. gcc -v -Os -I  /usr/include/python2.7 -lpython2.7 json2xml.c -o json2xml
 
